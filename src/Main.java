@@ -7,6 +7,7 @@ public class Main {
     int cantidad_product;
     final double Impuesto=0.21;
     boolean puedeComprar;
+
     double Dinero_ingresado;
         System.out.println("Bienvenido");
         Scanner scanner = new Scanner(System.in);
